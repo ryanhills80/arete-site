@@ -1,0 +1,14 @@
+@font-face{font-family:Marcellus;src:url(Marcellus_400Regular.ttf)}
+@font-face{font-family:'Work Sans';font-weight:400;src:url(WorkSans_400Regular.ttf)}
+@font-face{font-family:'Work Sans';font-weight:600;src:url(WorkSans_600SemiBold.ttf)}
+
+:root{--bg:#F2E4CF;--surface:#F8EEDF;--ink:#1B1410;--muted:#5C4A3C;--acc:#A3471F;--line:#C4622D;--border:#DCC7A8}
+@media (prefers-color-scheme:dark){:root{--bg:#17110D;--surface:#211812;--ink:#F1E2CA;--muted:#BFA88C;--acc:#E58550;--line:#E58550;--border:#3A2A1F}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Work Sans',system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 22px 80px}
+header{display:flex;align-items:center;gap:14px}header img{width:56px;height:56px;border:1.5px solid var(--ink)}
+.eyebrow{letter-spacing:.35em;text-transform:uppercase;color:var(--acc);font-weight:600;font-size:12px}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400}h1{font-size:34px;margin:4px 0}h2{font-size:23px;margin:34px 0 6px}
+.band{height:14px;margin:18px 0 26px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='14'%3E%3Cpath d='M0 13 H16 M14 13 V1 H3 V10 H10 V5 H7' fill='none' stroke='%23C4622D' stroke-width='1.4'/%3E%3C/svg%3E");background-repeat:repeat-x}
+a{color:var(--acc)}.muted{color:var(--muted)}footer{margin-top:48px;font-size:14px;color:var(--muted)}
+.card{background:var(--surface);border:1.5px solid var(--ink);padding:16px 20px;margin:12px 0}
